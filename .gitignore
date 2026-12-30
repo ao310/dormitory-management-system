@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+!*.pyd
+
+# Runtime / deployment artifacts produced on site
+宿舍管理系统_Windows桌面版/运行日志.txt
+宿舍管理系统_Windows桌面版/部署检查.txt
+宿舍管理系统_Windows桌面版/备份/
+宿舍管理系统_Windows桌面版/日志/
+宿舍数据.db-wal
+宿舍数据.db-shm
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+
+# local runtime data — never publish
+*.db
+*.db-wal
+*.db-shm
+宿舍管理系统_Windows桌面版/房间参数.csv

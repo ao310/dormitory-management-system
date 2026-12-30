@@ -1,0 +1,26 @@
+{
+  "name": "宿舍人员登记与用电/维修管理系统",
+  "short_name": "宿舍管理",
+  "description": "本地部署的宿舍入住、月度用电填报与维修时限管理系统",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f2f5f9",
+  "theme_color": "#1d3557",
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "/logo-icon.png",
+      "sizes": "505x380",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

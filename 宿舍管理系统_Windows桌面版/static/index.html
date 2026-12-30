@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1d3557">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="宿舍管理">
+<link rel="manifest" href="/manifest.json">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/icon.svg">
+<title>宿舍人员登记与用电/维修管理系统</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div id="app">
+  <div id="loginView" class="login-wrap">
+    <div class="login-card">
+      <div class="login-logo">
+        <div>
+          <h1>宿舍人员登记与用电/维修管理系统</h1>
+          <p>本地部署 · 多人协同 · 电脑与手机同入口</p>
+        </div>
+      </div>
+      <div class="field"><label>登录账号</label><input id="loginUser" type="text" placeholder="请输入账号" autocomplete="username"></div>
+      <div class="field"><label>登录密码</label><input id="loginPwd" type="password" placeholder="请输入密码" autocomplete="current-password"></div>
+      <button class="btn primary block" id="btnLogin">登录系统</button>
+      <div class="quick-accounts">
+        <span>默认账号一键填入：</span>
+        <button type="button" class="chip" data-u="admin" data-p="admin123">管理员</button>
+        <button type="button" class="chip" data-u="filler" data-p="filler123">填报人</button>
+        <button type="button" class="chip" data-u="reviewer" data-p="reviewer123">审核人</button>
+        <button type="button" class="chip" data-u="viewer" data-p="viewer123">查看人</button>
+      </div>
+      <div class="login-foot">首次使用请由管理员在【账号权限】中统一授权并分发账号；数据全部保存在本机，不上传外网。</div>
+    </div>
+  </div>
+
+  <div id="mainView" class="layout" hidden>
+    <aside class="sidebar" id="sidebar">
+      <div class="brand"><div><b>宿舍管理系统</b><small>本地台账 · 用电 · 维修</small></div></div>
+      <nav id="navList"></nav>
+      <div class="side-foot"><span id="sideUser"></span><button class="link-btn" id="btnLogout">退出</button></div>
+    </aside>
+    <div class="main">
+      <header class="topbar">
+        <button class="icon-btn mobile-only" id="btnMenu">☰</button>
+        <div class="top-title"><h2 id="pageTitle">宿舍总览看板</h2><span id="pageSub"></span></div>
+        <div class="top-actions">
+          <span class="role-badge" id="roleBadge"></span>
+          <button class="icon-btn" id="btnRefresh" title="刷新数据">↻</button>
+          <button class="icon-btn mobile-only" id="btnMobileHome" title="返回看板">⌂</button>
+        </div>
+      </header>
+      <main id="content" class="content"></main>
+    </div>
+  </div>
+</div>
+<div id="toastBox" class="toast-box"></div>
+<div id="modalRoot"></div>
+<script src="/app.js"></script>
+</body>
+</html>
